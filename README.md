@@ -7,7 +7,7 @@
 - `01_image_captioning.ipynb` — BLIPなどを使った画像キャプショニング
 - `image_captioning1.ipynb` — Qwen3-VLによる画像キャプショニング
 - `03_caption_to_image_exercise.ipynb` — キャプションから画像を生成する演習
-- `image_caption_image.ipynb` — 画像のキャプショニングと画像生成
+- `image_caption_image.ipynb` — 画像のキャプショニングと画像生成 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/REARU0924/semiB/blob/main/image_caption_image.ipynb)
 
 `images/` にはノートブックで使用する画像を含みます。
 
